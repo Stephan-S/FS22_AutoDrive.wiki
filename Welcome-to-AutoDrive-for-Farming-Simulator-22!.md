@@ -1,1 +1,0 @@
-In this wiki we will post the release notes and further informations.
