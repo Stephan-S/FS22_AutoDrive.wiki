@@ -1,8 +1,5 @@
 # Release 2.0.0.0 (17.12.2021):
 
-## Challenge FS22:
-- Rework of the complete GUI and damn lot of code adjustments were done
-
 ## New Functions:
 - Added automatic initial network creation based on traffic and AI splines inside the map
 - Added automatic curve creation option when connecting waypoints (using the mouse wheel)
@@ -17,6 +14,7 @@
 - Added automatic marker creation on unload/load triggers when they are targeted by the automatic target selection and there an AD path goes over the triger
 
 ## Reworks / Updates:
+- Rework of the complete GUI and many code adjustments for FS22
 - Reworkes refueling to get all needed fuels (diesel, E, DEF,...)
 - Reworked FS22 AIVE support
 - Some improvements to the unloader
