@@ -1,8 +1,5 @@
 # Release 2.0.0.0 (17.12.2021)
 
-## Herausforderung LS22:
-- Überarbeitung der kompletten GUI und verdammt viele Code-Anpassungen notwendig
-
 ## Neue Funktionen:
 - Automatische Erstellung von Straßennetzen basierend auf den Verkehrs- und KI-Splines innerhalb einer Karte hinzugefügt
 - Automatische Kurvenerstellung beim Verbinden von Wegpunkten wurde hinzugefügt (per Mausrad steuer-/einstellbar)
@@ -17,6 +14,7 @@
 - Automatische Zielpunkterstellung bei Ablade-/Ladeauslösern, wenn diese von der automatischen Ablade-Zielauswahl erfasst werden
 
 ## Überarbeitungen / Updates:
+- Überarbeitung der kompletten GUI und viele Code-Anpassungen für den LS22
 - Überarbeitung Tanken
 - Überarbeitete AIVE-Unterstützung
 - Einige Verbesserungen am Abfahrer
