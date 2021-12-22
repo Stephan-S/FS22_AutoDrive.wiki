@@ -1,3 +1,25 @@
+# Release 2.0.0.1 (22.12.2021):
+
+## Bugfixes:
+- automatische Routenerstellung funktionierte nicht korrekt (doppelte Linien, Sackgassen, fehlende Abbiegespuren), bei der Neuerstellung werden nun aber keine Kreuzungen mehr erstellt #4
+- Verschieben von Wegpunkten teilweise gefixt (Anpassung Click2Switch noch notwendig) #5
+- Wiederherstellung der Kameradrehungswerte nur beim PostLoad. Soll Probleme verhindern, wenn andere Mods diese Drehungen deaktivieren (z.Bsp. Click2Switch).
+- Server meldet unbekannte zuviele Dateien #3
+- Beim Speichern ging unter gewissen Umständen die Config bzw. das Streckennetz verloren #55
+- Zielpunkte mit einstelligen Wert wurden nicht gespeichert #16
+- Falsche Meldung, wenn man während der Fahrt anderen Wegpunkt auswählt #19
+- Fehlermeldung, wenn ein Fahrzeug zum Abschluss eines Auftrages parken sollte, aber kein P zugewiesen war #34
+- im MP hörten andere immer die Sounds von demjenigen, welcher gerade im Editor-Modus aktiv war (nur noch hörbar, wenn man selber im Editor-Modus ist) #46
+
+## Neue Funktionen:
+- AD kann im Helfer-HUD gesteuert werden #9
+
+## Sonstiges:
+- einige Übersetzungen korrigiert (vielen Dank an alle Helfer!)
+- Hintergrund/Transparenz vom HUD verbessert
+
+***
+
 # Release 2.0.0.0 (17.12.2021)
 
 ## Neue Funktionen:
