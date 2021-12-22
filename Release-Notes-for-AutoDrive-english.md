@@ -1,3 +1,25 @@
+# Release 2.0.0.1 (22.12.2021):
+
+## Bugfixes:
+- Automatic route generation did not work correctly (double lines, dead ends, missing turn lanes), but now no intersections are created automatically #4
+- Moving of waypoints partly fixed (adjustment Click2Switch still necessary) #5
+- Restoration of camera rotation values only on PostLoad. Should prevent problems when other mods disable these rotations (e.g. Click2Switch).
+- Server report unknown or too many files (no error) #3
+- When saving, the config was lost under certain circumstances #55
+- Destination points with single digit value were not saved #16
+- Wrong message at the end of a job when selecting other target point while driving #19
+- Error message when a vehicle should park after a finished job but no P was assigned #34
+- In MP others always heard the sounds of the one who was currently active in editor mode, now only audible if you are in editor mode yourself and sounds are activated #46
+
+## New functions:
+- AD can be controlled in the helper HUD #9
+
+## Other:
+- Some translations corrected or added (many thanks to the helpers!)
+- Background/transparency of HUD improved
+
+***
+
 # Release 2.0.0.0 (17.12.2021):
 
 ## New Functions:
