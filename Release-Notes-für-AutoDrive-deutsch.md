@@ -1,3 +1,31 @@
+# Release 2.0.0.2 (23.12.2021):
+
+## Bugfixes:
+- LUA-Fehler in der Synchro (Dedi-Server) #61
+- LUA-Fehler im Helfer-HUD, wenn man nicht in einem Fahrzeug saß #66
+- LUA-Fehler bzgl. Y-Koordinate #68
+- automatische Streckgenerierung erstellt Routen über den Kartenrand hinaus #64
+- Wasser wird nicht geladen #62
+- Abfahrer versenkt sich im See #71
+- mittlere Maustaste greift Wegpunkte #73
+- Ladewagen mit Siliermitteltank fahren nach dem Abladen nicht weiter #74
+
+## Neue Funktionen:
+- Debug-Infos für die Anfangspunkte einer Wegstrecke #36
+- Tastenbelegung für das Schicken zur Reparatur #78
+
+## Sonstiges:
+- Verbesserung bei der automatischen Kurvenerstellung (letztes Segment) #23
+- Verbesserung bzgl. Motorabschaltung (z.Bsp. beim Überladen) #70
+- Verbesserung beim Auffüllen einer Saatmaschine (Dünger&Saatgut) #72
+- AD-Zielpunkte werden im Helfer-HUD über den LS22-Zielen angezeigt #77
+
+## Experimentell:
+- Verbesserung bzgl. Anbaugeräte einklappen #75
+- U-Turn der Abfahrer auf min. reduziert
+
+***
+
 # Release 2.0.0.1 (22.12.2021):
 
 ## Bugfixes:
