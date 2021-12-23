@@ -1,3 +1,31 @@
+# Release 2.0.0.2 (23.12.2021):
+
+## Bugfixes:
+- LUA error in synchro (Dedi server) #61
+- LUA error in helper HUD when not sitting in a vehicle #66
+- LUA error concerning Y-coordinate #68
+- Automatic route generation creates routes beyond the map border #64
+- Water is not loaded #62
+- Unloader sinks in lake #71
+- Middle mouse button grabs waypoints #73
+- Auger wagons with silage tank do not continue after unloading #74
+
+## New functions:
+- Debug info for starting points of a route #36
+- Key assignment for sending vehicles for repair #78
+
+## Other:
+- Improvement in automatic curve creation (last segment) #23
+- Improvement concerning engine shutdown (e.g. when overloading) #70
+- Improvement in filling up a seed machine (fertilizer & seed) #72
+- AD target points are displayed in the helper HUD above the LS22 targets #77
+
+## Experimental:
+- Improvement regarding folding attachments #75
+- U-Turn of unloader reduced to min.
+
+***
+
 # Release 2.0.0.1 (22.12.2021):
 
 ## Bugfixes:
