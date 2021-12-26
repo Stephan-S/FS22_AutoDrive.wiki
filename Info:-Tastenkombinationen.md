@@ -21,7 +21,7 @@ im Editor-Modus:
 * verbinden: grüne Linie: LMB auf 1. Punkt, LMB auf 2. Punkt
 * verbinden: blaue Linie: LMB auf 2. Punkt, LMB auf 1. Punkt
 * verbinden: hellblaue Linie (rückwärts): LMB auf 1. Punkt, RMB auf 2. Punkt
-* verbinden: braune Linie: LMB auf 2. Punkt, LShift + LMB auf 1. Punkt
 * verbinden: orangene Linie: LMB auf 1. Punkt, LShift + LMB auf 2. Punkt
+* verbinden: braune Linie: LMB auf 2. Punkt, LShift + LMB auf 1. Punkt
 * Wegpunkt verschieben: mit RMB greifen, dann verschieben und RMB am neuen Ort loslassen
 * Wegpunkt verschieben und Höhe beibehalten: mit RMB greifen, LShift drücken und halten, dann erst den Wegpunkt verschieben
