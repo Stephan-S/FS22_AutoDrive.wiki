@@ -27,10 +27,10 @@ im Editor-Modus:
 * Wegpunkt verschieben und Höhe beibehalten: mit RMB greifen, LShift drücken und halten, dann erst den Wegpunkt verschieben
 
 ### Abkürzungen
-* LSTRG = linke STRG-Taste
-* RSTRG = rechte STRG-Taste
 * LMB = linke Maustaste
 * RMB = rechte Maustaste
+* LSTRG = linke STRG-Taste
+* RSTRG = rechte STRG-Taste
 * LALT = linke ALT-Taste
 * LShift = linke Shift-Taste
 * RShift = rechte Shift-Taste
