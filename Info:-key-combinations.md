@@ -1,9 +1,9 @@
-## Parking
+### Parking
 * assign P: LCTRL + RMB on P
 * delete P: LALT + RMB on P
 * send to P: LMB on P
 
-## Lines
+### Lines
 * record green line: LMB on REC
 * record blue line: RMB on REC
 * record orange line: LShift + LMB on REC
@@ -12,7 +12,7 @@
 * change waypoints between 2 intersections -> change direction: 1. LMB on crossing waypoint, 2. LCTRL + LMB on 1st waypoint behind the crossing
 * delete waypoints between 2 intersections: 1. LMB on crossing waypoint, 2. LShift + LCTRL +LALT + LMB on 1st waypoint behind the crossing
 
-## Waypoints
+### Waypoints
 * connect automatically during creation: hold LCTRL + LMB
 * connect green line: LMB on 1st waypoint, LMB on 2nd waypoint
 * connect blue line: LMB on 2nd waypoint, LMB on 1st waypoint
@@ -22,7 +22,7 @@
 * move waypoint: grab with RMB and move it
 * move waypoint on same altitude: grab with RMB, press and hold LShift, then move the waypoint
 
-## Abbreviations
+### Abbreviations
 * LCTRL = left STRG key
 * RCTRL = right STRG key
 * LMB = left mouse button
