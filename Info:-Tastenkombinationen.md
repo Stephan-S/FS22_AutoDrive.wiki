@@ -10,8 +10,8 @@ im Editor-Modus:
 * hellblaue Linie (rückwärts): LMB auf REC und dann einfach rückwärts fahren
 * orangene Linie aufzeichnen: LShift + LMB auf REC
 * braune Linie aufzeichnen: LShift + RMB auf REC
-* Wegpunkte zwischen 2 Kreuzungen ändern -> Priorität ändern: 1. LMB auf Kreizungspunkt, 2. LShift + LMB auf 1. Wegpunkt hinter der Kreuzung
-* Wegpunkte zwischen 2 Kreuzungen ändern -> Richtung ändern: 1. LMB auf Kreizungspunkt, 2. LSTRG + LMB auf 1. Wegpunkt hinter der Kreuzung
+* Wegpunkte zwischen 2 Kreuzungen ändern -> Priorität ändern: 1. LMB auf Kreuzungspunkt, 2. LShift + LMB auf 1. Wegpunkt hinter der Kreuzung
+* Wegpunkte zwischen 2 Kreuzungen ändern -> Richtung ändern: 1. LMB auf Kreuzungspunkt, 2. LSTRG + LMB auf 1. Wegpunkt hinter der Kreuzung
 * Wegpunkte zwischen 2 Kreuzungen löschen: 1. LMB auf den Kreuzungspunkt, 2. LShift + LSTRG +LALT + LMB auf 1. Wegpunkt hinter der Kreuzung
 * Kurve zwischen 2 Wegpunkten: LMB auf Wegpunkt, mit dem Mauszeiger auf den anderen Wegpunkt zeigen, Mausrad drehen bis die gewünschte Kurve erreicht ist und dann LMB auf den Wegpunkt
 
