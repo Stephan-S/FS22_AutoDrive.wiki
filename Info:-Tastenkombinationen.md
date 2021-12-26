@@ -25,3 +25,10 @@ im Editor-Modus:
 * verbinden: braune Linie: LMB auf 2. Punkt, LShift + LMB auf 1. Punkt
 * Wegpunkt verschieben: mit RMB greifen, dann verschieben und RMB am neuen Ort loslassen
 * Wegpunkt verschieben und Höhe beibehalten: mit RMB greifen, LShift drücken und halten, dann erst den Wegpunkt verschieben
+
+### Abkürzungen:
+* LSTRG = linke STRG-Taste
+* RSTRG = rechte STRG-Taste
+* LMB = linke Maustaste
+* RMB = rechte Maustaste
+* LALT = linke ALT-Taste
