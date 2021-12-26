@@ -26,7 +26,7 @@ im Editor-Modus:
 * Wegpunkt verschieben: mit RMB greifen, dann verschieben und RMB am neuen Ort loslassen
 * Wegpunkt verschieben und Höhe beibehalten: mit RMB greifen, LShift drücken und halten, dann erst den Wegpunkt verschieben
 
-### Abkürzungen:
+### Abkürzungen
 * LSTRG = linke STRG-Taste
 * RSTRG = rechte STRG-Taste
 * LMB = linke Maustaste
