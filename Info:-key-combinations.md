@@ -22,7 +22,7 @@
 * move waypoint: grab with RMB and move it
 * move waypoint on same altitude: grab with RMB, press and hold LShift, then move the waypoint
 
-### Abbreviations
+## Abbreviations
 * LCTRL = left STRG key
 * RCTRL = right STRG key
 * LMB = left mouse button
