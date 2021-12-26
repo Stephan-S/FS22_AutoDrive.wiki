@@ -20,7 +20,7 @@ im Editor-Modus:
 * automatisch bei Erstellung verbinden: LSTRG halten + LMB
 * verbinden: grüne Linie: LMB auf 1. Punkt, LMB auf 2. Punkt
 * verbinden: blaue Linie: LMB auf 2. Punkt, LMB auf 1. Punkt
-* verbinden: hellblaue Linie (rückwärts): LMB auf 1. Punkt, RMB auf 2. Punkt
+* verbinden: hellblaue Linie (rückwärts): LMB auf 1. Punkt, RShift + RMB auf 2. Punkt
 * verbinden: orangene Linie: LMB auf 1. Punkt, LShift + LMB auf 2. Punkt
 * verbinden: braune Linie: LMB auf 2. Punkt, LShift + LMB auf 1. Punkt
 * Wegpunkt verschieben: mit RMB greifen, dann verschieben und RMB am neuen Ort loslassen
@@ -32,3 +32,5 @@ im Editor-Modus:
 * LMB = linke Maustaste
 * RMB = rechte Maustaste
 * LALT = linke ALT-Taste
+* LShift = linke Shift-Taste
+* RShift = rechte Shift-Taste
