@@ -1,9 +1,9 @@
-## Parken
+### Parken
 * zuweisen (im Editor-Modus): LSTRG + RMB auf P
 * löschen (im Editor-Modus): LALT + RMB auf P
 * zum P schicken: LMB auf P
 
-## Strecken
+### Strecken
 im Editor-Modus:
 * grüne Linie aufzeichnen: LMB auf REC
 * blaue Linie aufzeichnen: RMB auf REC
@@ -15,7 +15,7 @@ im Editor-Modus:
 * Wegpunkte zwischen 2 Kreuzungen löschen: 1. LMB auf den Kreuzungspunkt, 2. LShift + LSTRG +LALT + LMB auf 1. Wegpunkt hinter der Kreuzung
 * Kurve zwischen 2 Wegpunkten: LMB auf Wegpunkt, mit dem Mauszeiger auf den anderen Wegpunkt zeigen, Mausrad drehen bis die gewünschte Kurve erreicht ist und dann LMB auf den Wegpunkt
 
-## Wegpunkte
+### Wegpunkte
 im Editor-Modus:
 * automatisch bei Erstellung verbinden: LSTRG halten + LMB
 * verbinden: grüne Linie: LMB auf 1. Punkt, LMB auf 2. Punkt
