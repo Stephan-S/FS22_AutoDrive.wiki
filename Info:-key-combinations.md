@@ -1,3 +1,5 @@
+Many key combinations can be looked up in the FS22 key assignments and/or freely assigned.
+
 ### Parking
 * assign P: LCTRL + RMB on P
 * delete P: LALT + RMB on P
