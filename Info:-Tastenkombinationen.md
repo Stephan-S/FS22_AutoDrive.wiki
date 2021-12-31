@@ -1,3 +1,5 @@
+Viele Tastenkombinationen können in den LS22-Tastenzuweisungen nachgesehen und/oder frei belegt werden.
+
 ### Parken
 * zuweisen (im Editor-Modus): LSTRG + RMB auf P
 * löschen (im Editor-Modus): LALT + RMB auf P
