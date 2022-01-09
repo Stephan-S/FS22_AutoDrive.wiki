@@ -1,3 +1,42 @@
+# Release 2.0.0.3 (09.01.2022):
+
+## Bugfixes:
+- Kursgenerator: Problem mit nicht verbundenen Kurven #63
+- Kursgenerator: Probleme mit einbahnigen Straßen #65
+- Helfer-HUD: falsche Anzeige von Filltypes bei Fahrzeugwechsel #80
+- Wegpunkte werden beim Rückwärtsfahren zu weit hinter dem Fahrzeug erstellt #90
+- einstellige Zielpunktnamen führten zu Fehlern #106
+- LUA-Fehler beim Transport von Bigbags #114
+- Abfahrer berücksichtigen den Anhänger beim rückwärtsfahren nicht #129
+- Drescher wurde vom Abfahrer nicht erkannt, wenn ein Non-Admin ihn steuerte #134
+- Anzeige AD-Zielmarker auf der Minimap #135
+- Fahrzeuge rechnen die Route ab dem aktuellen Wegpunkt statt vom Zielpunkt aus eine neue zu suchen #143
+- AD-Linien werden per Rechtsklick auf den Edit-Button nicht mehr angezeigt #167
+- Position des AD-HUD wurde nicht gespeichert bzw. beim Neustart nicht wieder geladen #167
+- das Wechseln von Zielpunkten per Tastenkombi erfolgt nicht alphanumerisch #168
+- Ladeflächen auf Fahrzeuge werden nicht als Abladepunkte von Dreschern erkannt #180
+- das Wechseln von Ladegut per Tastenkombi erfolgt nicht alphanumerisch #191
+- Wenn ein Fahrzeug zum Reparieren geschickt wurde, wollte es danach erneut reparieren fahren
+- Debug-Mapmarker wurden nicht gesynced, was eine Fehlerquelle für neue angelegte Ziele war
+
+## Neues:
+- AD hat ein neues Logo erhalten (Danke an FinalsFarming)
+- das HUD hat ein neues Design und Button erhalten (Danke an Daensky)
+
+## Sonstiges:
+- Icons bei den Notifications werden zentriert und größer angezeigt, ungenutzte wurden entfernt
+- Code aufgeräumt und ungenutzte Funktionen und Klassen entfernt
+- Fruchtkantenerkennung bei Drescherabfahrer verbessert (Verfolgung wird vorher abgebrochen, um mehr Platz für die Wendemanöver der Fahrzeuge zu lassen)
+- AD schickt ein Event, wenn es ein Fahrzeug geparkt hat (Schnittstelle für andere Mods)
+- Häcksler-Abfahrer hat nun vorberechnete Wendemanöver, um mit weniger Platz arbeiten zu können (aktuell nur 180° Wenden implementiert!)
+
+## Experimentell:
+- AD fährt schon los, bevor das automatische Einklappen von Anbaugeräten abgeschlossen ist #96
+- Feature für das Zuklappen von Anbaugeräten verbessert #131
+- Pfadberechnung basiert auf errechneter Fahrzeit statt der Strecke (wird noch beobachtet, da leicht höhere Performanceanforderung)
+
+***
+
 # Release 2.0.0.2 (23.12.2021):
 
 ## Bugfixes:
