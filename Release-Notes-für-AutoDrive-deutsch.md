@@ -100,7 +100,7 @@
 - Option hinzugefügt, um automatisch zu Reparaturpunkten (Werkstatt) zu fahren
 - Automatische Auswahl des Abladeziels (anhand des Verkaufspreises)
 - Automatische Auswahl von Abholpunkten hinzugefügt (anhand des Einkaufspreises)
-- Automatische Zielpunkterstellung bei Ablade-/Ladeauslösern, wenn diese von der automatischen Ablade-Zielauswahl erfasst werden
+- Automatische Zielpunkterstellung bei Ablade-/Ladeauslösern, wenn diese von der automatischen Ablade-/Abhol-Zielauswahl erfasst werden
 
 ## Überarbeitungen / Updates:
 - Überarbeitung der kompletten GUI und viele Code-Anpassungen für den LS22
