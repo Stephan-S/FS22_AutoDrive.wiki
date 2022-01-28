@@ -21,6 +21,7 @@ Many key combinations can be looked up in the FS22 key assignments and/or freely
 * connect orange line: LMB on 1st waypoint, LShift + LMB on 2nd waypoint
 * connect brown line: LMB on 2nd waypoint, LShift + LMB on 1st waypoint
 * connect light blue line (backward): LMB on 1st waypoint, RShift + LMB on 2nd waypoint
+* delete waypoint: LALT + LMB on waypoint
 * move waypoint: grab with RMB and move it
 * move waypoint on same altitude: grab with RMB, press and hold LShift, then move the waypoint
 
