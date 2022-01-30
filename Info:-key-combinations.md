@@ -15,6 +15,7 @@ Many key combinations can be looked up in the FS22 key assignments and/or freely
 * delete waypoints between 2 intersections: 1. LMB on crossing waypoint, 2. LShift + LCTRL +LALT + LMB on 1st waypoint behind the crossing
 
 ### Waypoints
+* show/hide waypoints: press RCTRL
 * connect automatically during creation: hold LCTRL + LMB
 * connect green line: LMB on 1st waypoint, LMB on 2nd waypoint
 * connect blue line: LMB on 2nd waypoint, LMB on 1st waypoint
