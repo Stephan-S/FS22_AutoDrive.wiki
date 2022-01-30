@@ -7,7 +7,6 @@ Viele Tastenkombinationen können in den LS22-Tastenzuweisungen nachgesehen und/
 
 ### Strecken
 im Editor-Modus:
-* Wegpunkte ein-/ausblenden: RSTRG drücken
 * grüne Linie aufzeichnen: LMB auf REC
 * blaue Linie aufzeichnen: RMB auf REC
 * hellblaue Linie (rückwärts): LMB auf REC und dann einfach rückwärts fahren
@@ -20,6 +19,7 @@ im Editor-Modus:
 
 ### Wegpunkte
 im Editor-Modus:
+* Wegpunkte ein-/ausblenden: RSTRG drücken
 * automatisch bei Erstellung verbinden: LSTRG halten + LMB
 * verbinden: grüne Linie: LMB auf 1. Punkt, LMB auf 2. Punkt
 * verbinden: blaue Linie: LMB auf 2. Punkt, LMB auf 1. Punkt
