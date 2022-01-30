@@ -1,3 +1,46 @@
+# Release 2.0.0.4 (30.01.2022):
+
+## Bugfixes und Verbesserungen:
+- Verbesserung in der Abfahrerroutine bzgl. Kartoffelernter #141, 252 & 258
+- Abfahrer fährt zu dicht neben dem Häcksler #213
+- Verbesserung in der Erkennung von Zuckerrohrerntern
+- Abfahrer fahren beim Abtanken während der Fahrt nicht unters Rohr #227, 249 & 295
+- Fehler bzgl. Tanken gefixt #203, 262 & 291
+- LUA-Fehler bzgl. der roten Linie #279
+- Servercrash wenn nicht verbundene Streckennetze existieren #237
+- Abfahrer findet keinen Weg vom Feld runter #256
+- falsche Zielpunktangabe bei Fehlermeldung #276
+- Fehlermeldung bzgl. messageBackground.dds #210
+- Tastenkombinationen bzgl. Routen editieren funktionieren nicht #232
+- Pfeiltastenkombis sorgen zwischen AD und CP für Fehler #278
+- möglicher Fix bei Benutzung des Mod "FS22_PlayerPositionSaver" #273
+- fehlerhafte und nicht mehr benötigte Übersetzung entfernt #281
+- alle Meldungen werden nur noch oben angezeigt #286
+- das AD-HUD kann im Helfermenü per Klick aufs X ausgeblendet werden
+- Verbesserung in der Sperre von Anhängerdeichseln bzgl. Rückwärtsfahren
+
+## Neues:
+- bei aktivem Editor-Modus wird das gesamte Streckennetz im Helfermenü angezeigt
+- AutoDrive und CoursePlay arbeiten wieder zusammen und der CP-Button ist wieder aktiv, wenn CP als Mod vorhanden ist.
+> Hierbei ist zu beachten, das der aktivierte CP-Button erst bei Ankunft von AD an einem Ziel ausgewertet wird:
+> - wurde AD nicht von CP gestartet, so wird CP mit dem ersten Punkt des CP-Kurses gestartet
+> - wurde AD von CP gestartet, so wird bei der Rückkehr am ersten AD-Ziel CP mit dem Punkt des CP-Kurses gestartet wo es aufgehört hat
+> 
+> Der CP-Button wird deaktiviert, wenn "manuell" in den gesamten Ablauf eingegriffen wird
+> - Änderung des ersten AD Zieles
+> - Tanken, Reparieren oder Parken schicken über Tastenkombi oder HUD
+> - automatisches Tanken, Reparieren oder Parken ist OK (wird von AD in den Ablauf eingegliedert)
+> oder der Spieler es selber deaktiviert.
+>
+> Diese Eingriffe bewirken auch, wenn AD nicht aktiv ist und ein laufender CP-Job wird damit auch angehalten.
+> Wird der AD-Modus geändert, hat diese keine Auswirkung, so lange das erste Ziel nicht geändert wird.
+>
+> Hinweise:
+> - wird eine Sämaschine ohne Dünger gestartet, meldet CP diese sofort als leer. Hier muss in CP die Düngefunktion deaktiviert werden
+> - es ist ratsam, die Aktivierung des CP-HUD mit rechter Maustaste auf eine andere Taste zu legen oder zu deaktivieren
+
+***
+
 # Release 2.0.0.3 (09.01.2022):
 
 ## Bugfixes:
