@@ -32,7 +32,7 @@
 > - automatisches Tanken, Reparieren oder Parken ist OK (wird von AD in den Ablauf eingegliedert)
 > oder der Spieler es selber deaktiviert.
 >
-> Diese Eingriffe bewirken auch, wenn AD nicht aktiv ist und ein laufender CP-Job wird damit auch angehalten.
+> Diese Eingriffe greifen auch, wenn AD nicht aktiv ist und ein laufender CP-Job wird damit angehalten.
 > Wird der AD-Modus geändert, hat diese keine Auswirkung, so lange das erste Ziel nicht geändert wird.
 >
 > Hinweise:
