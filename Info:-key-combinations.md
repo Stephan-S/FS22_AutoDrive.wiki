@@ -1,11 +1,12 @@
 Many key combinations can be looked up in the FS22 key assignments and/or freely assigned.
 
 ### Parking
-* assign P: LCTRL + RMB on P
-* delete P: LALT + RMB on P
+* assign P (in edit mode): LCTRL + RMB on P
+* delete P (in edit mode): LALT + RMB on P
 * send to P: LMB on P
 
 ### Lines
+in edit mode 
 * record green line: LMB on REC
 * record blue line: RMB on REC
 * record orange line: LShift + LMB on REC
@@ -15,6 +16,7 @@ Many key combinations can be looked up in the FS22 key assignments and/or freely
 * delete waypoints between 2 intersections: 1. LMB on crossing waypoint, 2. LShift + LCTRL +LALT + LMB on 1st waypoint behind the crossing
 
 ### Waypoints
+in edit mode 
 * show/hide waypoints: press RCTRL
 * connect automatically during creation: hold LCTRL + LMB
 * connect green line: LMB on 1st waypoint, LMB on 2nd waypoint
