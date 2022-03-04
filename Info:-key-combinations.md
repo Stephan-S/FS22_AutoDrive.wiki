@@ -1,39 +1,39 @@
 Many key combinations can be looked up in the FS22 key assignments and/or freely assigned.
 
 ### Parking
-* assign P (in edit mode): LCTRL + RMB on P
-* delete P (in edit mode): LALT + RMB on P
-* send to P: LMB on P
+* assign P (in edit mode): <kbd>LCTRL</kbd> + <kbd>RMB</kbd> on P
+* delete P (in edit mode): <kbd>LALT</kbd> + <kbd>RMB</kbd> on P
+* send to P: <kbd>LMB</kbd> on P
 
 ### Lines
 in edit mode 
-* record green line: LMB on REC
-* record blue line: RMB on REC
-* record orange line: LShift + LMB on REC
-* record brown line: LShift + RMB on REC
-* change waypoints between 2 intersections -> change priority: 1. LMB on crossing waypoint, 2. LShift + LMB on 1st waypoint behind the crossing
-* change waypoints between 2 intersections -> change direction: 1. LMB on crossing waypoint, 2. LCTRL + LMB on 1st waypoint behind the crossing
-* delete waypoints between 2 intersections: 1. LMB on crossing waypoint, 2. LShift + LCTRL +LALT + LMB on 1st waypoint behind the crossing
+* record green line: <kbd>LMB</kbd> on REC
+* record blue line: <kbd>RMB</kbd> on REC
+* record orange line: <kbd>LShift</kbd> + <kbd>LMB</kbd> on REC
+* record brown line: <kbd>LShift</kbd> + <kbd>RMB</kbd> on REC
+* change waypoints between 2 intersections -> change priority: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LShift</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
+* change waypoints between 2 intersections -> change direction: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
+* delete waypoints between 2 intersections: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LShift</kbd> + <kbd>LCTRL</kbd> + <kbd>LALT</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
 
 ### Waypoints
 in edit mode 
-* show/hide waypoints: press RCTRL
-* connect automatically during creation: hold LCTRL + LMB
-* connect green line: LMB on 1st waypoint, LMB on 2nd waypoint
-* connect blue line: LMB on 2nd waypoint, LMB on 1st waypoint
-* connect orange line: LMB on 1st waypoint, LShift + LMB on 2nd waypoint
-* connect brown line: LMB on 2nd waypoint, LShift + LMB on 1st waypoint
-* connect light blue line (backward): LMB on 1st waypoint, RShift + LMB on 2nd waypoint
-* change waypoint priority: LShift + LMB on waypoint
-* delete waypoint: LALT + LMB on waypoint
-* move waypoint: grab with RMB and move it
-* move waypoint on same altitude: grab with RMB, press and hold LShift, then move the waypoint
+* show/hide waypoints: press <kbd>RCTRL</kbd>
+* connect automatically during creation: hold <kbd>LCTRL</kbd> + <kbd>LMB</kbd>
+* connect green line: <kbd>LMB</kbd> on 1st waypoint, <kbd>LMB</kbd> on 2nd waypoint
+* connect blue line: <kbd>LMB</kbd> on 2nd waypoint, <kbd>LMB</kbd> on 1st waypoint
+* connect orange line: <kbd>LMB</kbd> on 1st waypoint, <kbd>LShift</kbd> + <kbd>LMB</kbd> on 2nd waypoint
+* connect brown line: <kbd>LMB</kbd> on 2nd waypoint, <kbd>LShift</kbd> + <kbd>LMB</kbd> on 1st waypoint
+* connect light blue line (backward): <kbd>LMB</kbd> on 1st waypoint, <kbd>RShift</kbd> + <kbd>LMB</kbd> on 2nd waypoint
+* change waypoint priority: <kbd>LShift</kbd> + <kbd>LMB</kbd> on waypoint
+* delete waypoint: <kbd>LALT</kbd> + <kbd>LMB</kbd> on waypoint
+* move waypoint: grab with <kbd>RMB</kbd> and move it
+* move waypoint on same altitude: grab with <kbd>RMB</kbd>, press and hold <kbd>LShift</kbd>, then move the waypoint
 
 ### Abbreviations
-* LMB = left mouse button
-* RMB = right mouse button
-* LCTRL = left STRG key
-* RCTRL = right STRG key
-* LALT = left ALT key
-* LShift = left Shift key
-* RShift = right Shift key
+* <kbd>LMB</kbd> = left mouse button
+* <kbd>RMB</kbd> = right mouse button
+* <kbd>LCTRL</kbd> = left STRG key
+* <kbd>RCTRL</kbd> = right STRG key
+* <kbd>LALT</kbd> = left ALT key
+* <kbd>LShift</kbd> = left Shift key
+* <kbd>RShift</kbd> = right Shift key
