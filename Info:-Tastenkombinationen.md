@@ -20,6 +20,7 @@ im Editor-Modus:
 ### Wegpunkte
 im Editor-Modus:
 * Wegpunkte ein-/ausblenden: <kbd>RSTRG</kbd> drücken
+* einzelnen Wegpunkt erstellen: <kbd>LSTRG</kbd> + <kbd>LMB</kbd>
 * automatisch bei Erstellung verbinden: <kbd>LSTRG</kbd> halten + <kbd>LMB</kbd>
 * verbinden: grüne Linie: <kbd>LMB</kbd> auf 1. Punkt, <kbd>LMB</kbd> auf 2. Punkt
 * verbinden: blaue Linie: <kbd>LMB</kbd> auf 2. Punkt, <kbd>LMB</kbd> auf 1. Punkt
