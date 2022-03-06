@@ -18,6 +18,7 @@ in edit mode
 ### Waypoints
 in edit mode 
 * show/hide waypoints: press <kbd>RCTRL</kbd>
+* create one waypoint: <kbd>LCTRL</kbd> + <kbd>LMB</kbd>
 * connect automatically during creation: hold <kbd>LCTRL</kbd> + <kbd>LMB</kbd>
 * connect green line: <kbd>LMB</kbd> on 1st waypoint, <kbd>LMB</kbd> on 2nd waypoint
 * connect blue line: <kbd>LMB</kbd> on 2nd waypoint, <kbd>LMB</kbd> on 1st waypoint
