@@ -1,17 +1,17 @@
 Viele Tastenkombinationen können in den LS22-Tastenzuweisungen nachgesehen und/oder frei belegt werden.
 
 ### Parken
-* zuweisen (im Editor-Modus): <kbd>LSTRG</kbd> + <kbd>LMB</kbd> auf P
-* löschen (im Editor-Modus): <kbd>LALT</kbd> + <kbd>LMB</kbd> auf P
+* zuweisen (im Editor-Modus): <kbd>LSTRG</kbd> + <kbd>RMB</kbd> auf P
+* löschen (im Editor-Modus): <kbd>LALT</kbd> + <kbd>RMB</kbd> auf P
 * zum P schicken: <kbd>LMB</kbd> auf P
 
 ### Strecken
 im Editor-Modus:
 * grüne Linie aufzeichnen: <kbd>LMB</kbd> auf REC
-* blaue Linie aufzeichnen: <kbd>LMB</kbd> auf REC
+* blaue Linie aufzeichnen: <kbd>RMB</kbd> auf REC
 * hellblaue Linie (rückwärts): <kbd>LMB</kbd> auf REC und dann einfach rückwärts fahren
 * orangene Linie aufzeichnen: <kbd>LShift</kbd> + <kbd>LMB</kbd> auf REC
-* braune Linie aufzeichnen: <kbd>LShift</kbd> + <kbd>LMB</kbd> auf REC
+* braune Linie aufzeichnen: <kbd>LShift</kbd> + <kbd>RMB</kbd> auf REC
 * Wegpunkte zwischen 2 Kreuzungen ändern -> Priorität ändern: 1. <kbd>LMB</kbd> auf Kreuzungspunkt, 2. <kbd>LShift</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
 * Wegpunkte zwischen 2 Kreuzungen ändern -> Richtung ändern: 1. <kbd>LMB</kbd> auf Kreuzungspunkt, 2. <kbd>LSTRG</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
 * Wegpunkte zwischen 2 Kreuzungen löschen: 1. <kbd>LMB</kbd> auf den Kreuzungspunkt, 2. <kbd>LShift</kbd> + <kbd>LSTRG</kbd> + <kbd>LALT</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
@@ -29,12 +29,12 @@ im Editor-Modus:
 * verbinden: braune Linie: <kbd>LMB</kbd> auf 2. Punkt, <kbd>LShift</kbd> + <kbd>LMB</kbd> auf 1. Punkt
 * Wegpunkt-Prio ändern: <kbd>LShift</kbd> + <kbd>LMB</kbd> auf Wegpunkt
 * Wegpunkt löschen: <kbd>LALT</kbd> + <kbd>LMB</kbd> auf den Wegpunkt
-* Wegpunkt verschieben: mit <kbd>LMB</kbd> greifen, dann verschieben und <kbd>LMB</kbd> am neuen Ort loslassen
-* Wegpunkt verschieben und Höhe beibehalten: mit <kbd>LMB</kbd> greifen, <kbd>LShift</kbd> drücken und halten, dann erst den Wegpunkt verschieben
+* Wegpunkt verschieben: mit <kbd>RMB</kbd> greifen, dann verschieben und <kbd>RMB</kbd> am neuen Ort loslassen
+* Wegpunkt verschieben und Höhe beibehalten: mit <kbd>RMB</kbd> greifen, <kbd>LShift</kbd> drücken und halten, dann erst den Wegpunkt verschieben
 
 ### Abkürzungen
 * <kbd>LMB</kbd> = linke Maustaste
-* <kbd>LMB</kbd> = rechte Maustaste
+* <kbd>RMB</kbd> = rechte Maustaste
 * <kbd>LSTRG</kbd> = linke STRG-Taste
 * <kbd>RSTRG</kbd> = rechte STRG-Taste
 * <kbd>LALT</kbd> = linke ALT-Taste
