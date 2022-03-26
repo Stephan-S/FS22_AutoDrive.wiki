@@ -1,3 +1,56 @@
+# Release 2.0.0.5 (26.03.2022):
+
+## Bugfixes und Verbesserungen:
+- Streckennetz-Debugging um "4_" für beidseitige Strecken erweitert #259
+> - 1_ = Ende einer Einwegstrecke ohne Verbindung
+> - 2_ = Winkel für rückwärts fahren ist größer als 90°
+> - 3_ = Anfang einer Einwegstrecke ohne Verbindung
+> - 4_ = Anfang oder Ende einer beidseitigen Strecke ohne Verbindung (neu) 
+
+- REC-Funktion lässt das Spiel "einfrieren" #337
+- Streckenaufzeichnung mit z.Bsp. einem Radlader führte zu einem LUA-Fehler #301 & #377
+- Vermeidung des Verschiebens von Wegpunkten in der Kartenansicht vom Helfermenü #303
+- Fruchtumfahrung durch Erkennung der neuen Grasart in LS22 verbessert #184
+- Berücksichtigung der Masse statt m³ bei Füllstandserkennung von Ernter-Abfahrern (in LS22-Optionen aktivierbar)
+- Zusammenarbeit der Abfahrer mit Kartoffelrodern verbessert #311
+- Pfadfindung zum Drescher startet zu früh (Rohr noch nicht vollständig ausgefahren) #419
+- Abfahrer setzt nach dem Abtanken nicht zurück #315
+- diverse Bugfixes und Verbesserungen am Helfersystem, wenn CP an AD übergeben hat #322
+- Optimierung bzgl. Übergabe an CoursePlay zwecks Start am ersten oder Fortsetzung am letzten CoursePlay-Wegpunkt
+- Abfahrer wartet Wendemanöver von CoursePlay nicht ab #326
+- Verbesserung bei CoursePlay-Häckslern bzgl. der Verfolgung
+- AD übergibt im MP nicht an CoursePlay, wenn man selber im Fahrzeug sitzt #368
+- Deaktivierung CoursePlay-Button in den AD-Modi "Fahren" und "Abladen" #385
+- "Click to switch" (vom CP-Team) wurde gefixt #355
+- Verbesserung des Zusammenklappen von Fahrzeugen und Anbaugeräten, Einklappen ist jetzt standartmäßig aktiviert, bei Problemen experimentellen Schalter deaktivieren!
+- transportierte Geräte, welche nicht angekoppelt sind, werden mit repariert wenn sie dem Hof des Transportfahrzeuges gehören (z.Bsp. Schneidwerke auf einem Wagen)
+- Ingame-Ballensammler können entladen werden, wenn ein "Ballen"-Trigger durchfahren wird (Abholen&Abliefern)
+- bei der automatischen Auswahl der Abladeseite oder Abladeseite=hinten wird versucht, den Kornschieber nicht zu benutzen
+- IVT-Getriebe hat am Berg keine Leistung #371
+- die Lohnhöhe wird vom Feldarbeiter aus dem Spiel übernommen, andere Einstellungen z.B. von Mods werden somit korrekt berechnet #398
+- Routen Manager funktionierte teilweise nicht mehr (Vorgehen: Spiel starten, speichern + beenden und danach alles aus "autoDrive" nach modSettings\FS22_AutoDrive verschieben)
+- Kollisionserkennung beim Rückwärtsfahren verbessert #274
+- mit Schneidwerkswagen rückwärtsfahren geht nicht #340
+- Durchfahrsilo-Problem mit zu langsamen Abladen am Anfang #194
+- Problem beim Rückwärts-Abladen bei Einstellung kleiner Silo-Abstände (10m) behoben #347
+- Automatische Shopauswahl für das Kaufen und Verkaufen lässt sich in "Abladen" nicht de- und aktivieren (blaue Hängersymbole), wird bei Modus-Wechsel immer deaktiviert #297
+- Probleme beim Befüllen der Gewächshäuser mit Wasser behoben #394
+- Arbeitslicht wird bei Be- und Entladen sowie Fahren in Silos eingeschaltet wenn aktiviert -> default ein (nichtfunktionale Einstellungen) #392
+- verbesserte Berechnung des Kurvenradius
+- Mod-Konflikt "Schmierfett" behoben, wird nicht unterstützt #418
+- korrigierte Berechnung in getTractorTrainLength
+- Abfahrer werden per FillUnit gesteuert, nicht mehr per Fahrzeug (bessere Erkennung von z.B. Wechselbrücken/-aufsätzen)
+- diverse unnötige LUA-Fehler gefixt
+
+## nicht gefixt oder nicht lösbar:
+- bei selbstfahrenden Tankfahrzeugen wird Diesel nicht als ladbares Tankgut angezeigt, Prüfung noch offen #233
+- "Fahrzeug fährt tanken", aber bleibt dann am AiO-Silo stehen #188
+
+## Neues:
+- AD kann per AutoLoad-Mod von Achimobil Paletten, Bags und Ballen be- und entladen, bitte aktuellste Version nutzen!
+
+***
+
 # Release 2.0.0.4 (30.01.2022):
 
 ## Bugfixes und Verbesserungen:
