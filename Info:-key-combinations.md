@@ -1,6 +1,6 @@
 Many key combinations can be looked up in the FS22 key assignments and/or freely assigned.
 
-### Helper map
+### PDA and helper map
 if activated in the personal settings:
 * set upper target point: <kbd>LMB</kbd> on an AD target point
 * set lower target point: <kbd>RMB</kbd> on an AD target point
