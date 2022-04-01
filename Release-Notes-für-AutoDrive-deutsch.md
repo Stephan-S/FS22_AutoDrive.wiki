@@ -47,7 +47,7 @@
 - "Fahrzeug fährt tanken", aber bleibt dann am AiO-Silo stehen #188
 
 ## Neues:
-- AD kann per AutoLoad-Mod von Achimobil Paletten, Bags und Ballen be- und entladen, bitte aktuellste Version nutzen!
+- AD kann per AutoLoad-Mod von Achimobil Paletten, Bags und Ballen be- und entladen, bitte aktuellste Version nutzen (mind. 1.6.0.0)!
 
 ***
 
