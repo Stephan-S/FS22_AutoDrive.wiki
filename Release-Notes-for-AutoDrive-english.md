@@ -42,11 +42,11 @@
 - Drivers are controlled by FillUnit, no longer by vehicle (better recognition of e.g. swap bodies/add-ons)
 - Fixed several LUA bugs
 
-## nicht gefixt oder nicht lösbar:
+## not fixed or not solveable:
 - For self-driven tankers diesel is not shown as loadable good, check still open #233
 - "Vehicle drives to refuel" but then stops at AiO silo #188
 
-## Neues:
+## New:
 - AD can load and unload pallets, bags and bales via AutoLoad-Mod from Achimobil, please use latest version of it!
 
 ***
