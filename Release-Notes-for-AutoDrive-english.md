@@ -47,7 +47,7 @@
 - "Vehicle drives to refuel" but then stops at AiO silo #188
 
 ## New:
-- AD can load and unload pallets, bags and bales via AutoLoad-Mod from Achimobil, please use latest version of it!
+- AD can load and unload pallets, bags and bales via AutoLoad-Mod from Achimobil, please use latest version of it (min. 1.6.0.0)!
 
 ***
 
