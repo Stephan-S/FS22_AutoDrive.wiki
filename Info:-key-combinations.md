@@ -1,5 +1,10 @@
 Many key combinations can be looked up in the FS22 key assignments and/or freely assigned.
 
+### Helper map
+if activated in the personal settings:
+* set upper target point: <kbd>LMB</kbd> on an AD target point
+* set lower target point: <kbd>RMB</kbd> on an AD target point
+
 ### Parking
 * assign P (in edit mode): <kbd>LCTRL</kbd> + <kbd>RMB</kbd> on P
 * delete P (in edit mode): <kbd>LALT</kbd> + <kbd>RMB</kbd> on P
