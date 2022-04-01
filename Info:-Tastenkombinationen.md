@@ -1,5 +1,10 @@
 Viele Tastenkombinationen können in den LS22-Tastenzuweisungen nachgesehen und/oder frei belegt werden.
 
+### Helfermap
+wenn in den persönlichen Einstellungen aktiviert:
+* oberes Ziel setzen: <kbd>LMB</kbd> auf einen AD-Zielpunkt
+* unteres Ziel setzen: <kbd>RMB</kbd> auf einen AD-Zielpunkt
+
 ### Parken
 * zuweisen (im Editor-Modus): <kbd>LSTRG</kbd> + <kbd>RMB</kbd> auf P
 * löschen (im Editor-Modus): <kbd>LALT</kbd> + <kbd>RMB</kbd> auf P
