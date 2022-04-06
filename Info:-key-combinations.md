@@ -1,5 +1,7 @@
 Many key combinations can be looked up in the FS22 key assignments and/or freely assigned.
 
+Show/hide mouse pointer: middle mouse button
+
 ### PDA and helper map
 if activated in the personal settings:
 * set upper target point: <kbd>LMB</kbd> on an AD target point
