@@ -1,5 +1,7 @@
 Viele Tastenkombinationen können in den LS22-Tastenzuweisungen nachgesehen und/oder frei belegt werden.
 
+Mauszeiger anzeigen/verstecken: mittlere Maustaste
+
 ### PDA- und Helfermap
 wenn in den persönlichen Einstellungen aktiviert:
 * oberes Ziel setzen: <kbd>LMB</kbd> auf einen AD-Zielpunkt
