@@ -21,6 +21,7 @@ in edit mode
 * change waypoints between 2 intersections -> change priority: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LShift</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
 * change waypoints between 2 intersections -> change direction: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
 * delete waypoints between 2 intersections: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LShift</kbd> + <kbd>LCTRL</kbd> + <kbd>LALT</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
+* automatic curve: <kbd>LMB</kbd> to 1st waypoint, move mouse pointer over 2nd waypoint and scroll mouse wheel until the desired curve is reached, <kbd>LMB</kbd> to 2nd waypoint
 
 ### Waypoints
 in edit mode 
@@ -32,7 +33,6 @@ in edit mode
 * connect orange line: <kbd>LMB</kbd> on 1st waypoint, <kbd>LShift</kbd> + <kbd>LMB</kbd> on 2nd waypoint
 * connect brown line: <kbd>LMB</kbd> on 2nd waypoint, <kbd>LShift</kbd> + <kbd>LMB</kbd> on 1st waypoint
 * connect light blue line (backward): <kbd>LMB</kbd> on 1st waypoint, <kbd>RShift</kbd> + <kbd>LMB</kbd> on 2nd waypoint
-* automatic curve: <kbd>LMB</kbd> to 1st waypoint, move mouse pointer over 2nd waypoint and scroll mouse wheel until the desired curve is reached, <kbd>LMB</kbd> to 2nd waypoint
 * change waypoint priority: <kbd>LShift</kbd> + <kbd>LMB</kbd> on waypoint
 * delete waypoint: <kbd>LALT</kbd> + <kbd>LMB</kbd> on waypoint
 * move waypoint: grab with <kbd>RMB</kbd> and move it
