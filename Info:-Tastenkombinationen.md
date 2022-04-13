@@ -12,7 +12,7 @@ wenn in den persönlichen Einstellungen aktiviert:
 * löschen (im Editor-Modus): <kbd>LALT</kbd> + <kbd>RMB</kbd> auf P
 * zum P schicken: <kbd>LMB</kbd> auf P
 
-### Strecken
+### Strecken aufzeichnen (während dem Fahren)
 im Editor-Modus:
 * grüne Linie aufzeichnen: <kbd>LMB</kbd> auf REC
 * blaue Linie aufzeichnen: <kbd>RMB</kbd> auf REC
