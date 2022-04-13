@@ -12,8 +12,8 @@ if activated in the personal settings:
 * delete P (in edit mode): <kbd>LALT</kbd> + <kbd>RMB</kbd> on P
 * send to P: <kbd>LMB</kbd> on P
 
-### Lines (while driving)
-in edit mode 
+### Lines
+in edit mode (while driving)
 * record green line: <kbd>LMB</kbd> on REC
 * record light blue line (backward): <kbd>LMB</kbd> on REC, then drive backward
 * record blue line: <kbd>RMB</kbd> on REC
@@ -25,7 +25,7 @@ in edit mode
 * Curve between 2 waypoints: <kbd>LMB</kbd> to waypoint, point mouse cursor to the other waypoint, turn mouse wheel until the desired curve is reached and then <kbd>LMB</kbd> to the waypoint
 
 ### Waypoints
-in edit mode 
+in edit mode
 * show/hide waypoints: press <kbd>RCTRL</kbd>
 * create one waypoint: <kbd>LCTRL</kbd> + <kbd>LMB</kbd>
 * connect automatically during creation: hold <kbd>LCTRL</kbd> + <kbd>LMB</kbd>
