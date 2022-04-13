@@ -12,9 +12,10 @@ if activated in the personal settings:
 * delete P (in edit mode): <kbd>LALT</kbd> + <kbd>RMB</kbd> on P
 * send to P: <kbd>LMB</kbd> on P
 
-### Lines
+### Lines (while driving)
 in edit mode 
 * record green line: <kbd>LMB</kbd> on REC
+* record light blue line (backward): <kbd>LMB</kbd> on REC, then drive backward
 * record blue line: <kbd>RMB</kbd> on REC
 * record orange line: <kbd>LShift</kbd> + <kbd>LMB</kbd> on REC
 * record brown line: <kbd>LShift</kbd> + <kbd>RMB</kbd> on REC
