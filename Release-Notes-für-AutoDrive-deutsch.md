@@ -1,3 +1,58 @@
+# Release 2.0.0.6 (28.05.2022):
+
+## Bugfixes und Verbesserungen:
+- Helfer löscht sich nicht #441
+- Lenkachsen (z.Bsp. bei Ladewagen) werden bei Rückwärtsfahrt nicht gesperrt #435
+- AutoLoad führte zu div. Problemen #437, #451, #453 & #539
+- ab FS22_aPalletAutoLoader 1.7.1.1 wird "Abladen hinten" unterstützt
+- Wartezeit beim Paletten aufladen per AutoLoad auch am Belade-Punkt #431
+- Fehler TensionBelts.lua #477
+- Abfahrer steckt beim Drescher abfahren fest
+- Abfahrer folgt Drescher ohne abzutanken #391
+- "Fold implements" klappt Drescher ein, auch wenn dieser nicht leer ist #506
+- Füllstandserkennung bei Sämaschinen mit Düngefunktionm wenn Saatgut oder Dünger leer ist
+- Fülltyp-Erkennung überarbeitet (Anzeige und Auswahl abhängig von zulässigen Fülltypen der Fahrzeuge, Anhänger, etc.) #233
+- beim Nachladen von unterstütztem Fülltyp kam es vor, das eine falsche Füll-Animation gestartet wurde
+- Ladewagen kann an Kaufsilo nicht befüllt werden #429
+- statt Herbizid wurde an Multifrucht-Einkaufsstationen Dünger geladen und umgekehrt #490
+- Meldungen zeigen immer den Fahrzeug-Namen an, auch in der Meldungs-Historie
+- Abladen in Durchfahrsilo optimiert
+- Fehler Specialization.lua:1566 behoben #442
+- Debug Marker 4_ zeigt "tote" Enden, auch wenn dort Zielpunkte vorhanden sind (blaue Linien) #259
+- automatisch Auftanken nur da, wo auch manuell getankt werden kann (keine AIO-Silos) #485
+- Beim Tanken sollten alle unterstützten Kraftstoffe aufgefüllt werden, auch z.B. DEF
+- Zeichen ",;" in Ordnernamen werden umgewandelt in "_" #516
+- neue Anhänger-Varianten "semitrailerCar" können nicht rückwärts fahren #510
+- Übersetzungen für die Farbauswahl hinzugefügt, Liste in FS22 blau
+- Fahrzeug blinkt bei Rückwärtsstrecke (Warnblinker, in Optionen einstellbar) #236
+
+## nicht gefixt oder aktuell nicht lösbar:
+- [Dedi-Server] Probleme mit Vanilla-Ballensammelwagen #538
+
+## Neues:
+- Menü mit Controller und Tastatur steuerbar #292
+- Debug Marker 9_ zeigt noch mögliche Fehler an, können jedoch tatsächlich auch keine sein
+- CP kann den Steinesammler an AD übergeben (Abholen&Abliefern) #421
+- Trennung von Map- und User-Einstellungen (verschiedene Dateien im savegame) #524 
+- Verbesserung Kollisionsboxen (neue Fahrzeug-Vermessung) #536
+> In LS22 sind die Fahrzeuge meist größer (in XML) definiert als sie tatsächlich sind.
+> Das führt bei AD dazu, das Fahrzeuge auf Straßen mit geringem (Seiten-) Abstand schon als Kollision erkannt werden obwohl noch ausreichend Platz dazwischen wäre.
+> Um dies zu vermeiden, wird die Kollision nach vorne, hinten, links und rechts für alle zum Fahrzeug gehörenden Teile ermittelt.
+> Dazu werden beim Einsteigen in ein Fahrzeug, Start von AD oder nach Zusammenklappen durch AD alle Anbauten des kompletten Gespanns vermessen (Mischungen aus un- und vermessenen Fahrzeugen sind normal und kein Fehler).
+> Es werden aber nur Fahrzeuge, Anhänger und Anbauten vermessen, welche keine Teile mit Rotation um die Hochachse haben.
+> Zum Beispiel haben Anhänger mit Drehschemel das bewegliche Drehgestell mit Rotation um die Hochachse und dieses kann auch "verdreht" dastehen.
+> Würde jetzt eine Messung erfolgen, wäre die äußere Kollision das gedrehte Drehgestell mit Deichsel, was wesentlich "breiter" im Vergleich zum gerade gezogenen Anhänger ist.
+> Hier mag jetzt der Einwand kommen "Aber man kann ja auch messen, wenn der irgendwann gerade ist", speichern, laden etc. -> komplizierter geht immer...!
+> Aktuell werden noch 20 cm "Sicherheitsabstand" aussen herum dazugerechnet.
+- CP nutzt AD fürs Tanken, Reparieren und Parken #351, #433, #494 & #519
+> AD fährt Tanken und Reparieren wenn von CP angefordert, Einstellungen von CP haben aber Vorrang.
+> Achtung: auch Ernter werden zum Reparieren und Tanken geschickt inkl. der aktuellen Anbaugeräte!
+> Im Modus "Abholen / Abliefern" mit CP-Feldarbeit wird bei Arbeitsende das Fahrzeug-Gespann entladen bevor geparkt wird, wenn "am Ende parken" in AD aktiviert ist.
+> AD wird nur in sinnvollen Modi aktiviert, wenn falscher Modus ausgewählt -> Meldung
+> Beispiel: Fahren ist nicht sinnvoll für z.B. Sämaschinen, kann jedoch für "Fertig-Meldung" verwendet werden.
+
+***
+
 # Release 2.0.0.5 (26.03.2022):
 
 ## Bugfixes und Verbesserungen:
