@@ -1,3 +1,11 @@
+# Release 2.0.0.7 (01.07.2022):
+
+## Bugfixes und Verbesserungen:
+- bei aktiven Förderbänder erfolgt keine Kollisionserkennung mehr #551
+- Benutzereinstellungen wurden nicht gespeichert #554
+
+***
+
 # Release 2.0.0.6 (28.05.2022):
 
 ## Bugfixes und Verbesserungen:
