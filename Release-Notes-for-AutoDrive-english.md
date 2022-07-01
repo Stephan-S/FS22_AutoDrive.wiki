@@ -1,6 +1,14 @@
+# Release 2.0.0.7 (01.07.2022):
+
+## Bugfixes and improvements:
+- no collision check for active conveyor belts #551
+- user settings were not saved #554
+
+***
+
 # Release 2.0.0.6 (28.05.2022):
 
-## Bugfixes and improvements::
+## Bugfixes and improvements:
 - helper does not delete itself #441
 - steering axles (e.g. on loader wagons) are not locked when reversing #435
 - AutoLoad caused several problems #437, #451, #453 & #539
