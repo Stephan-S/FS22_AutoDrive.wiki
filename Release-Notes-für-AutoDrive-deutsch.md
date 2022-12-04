@@ -1,3 +1,33 @@
+# Release 2.0.0.9 (04.12.2022):
+
+## Bugfixes and improvements:
+- diverse Probleme mit dem PnH-DLC behoben
+- Zähler für verteiltes Beladen behoben (zählt nach jedem Beladevorgang runter) #532
+- letzten Wegpunkt eines Abschnitts löschen, wenn es eine Sackgasse ist
+- fährt ein AD-Abfahrer tanken oder reparieren, werden andere AD-Abfahrer der Erntemaschine sofort zugewiesen
+- Probleme AD-Abfahrer in Verbindung CP-ÜLW behoben
+- diverse Probleme mit ÜLW behoben #575 #654 #686
+- im Multiplayer spielt die Fahrzeugzugehörigkeit beim Verkauf von Gütern eine Rolle #39
+- Krone GX520 schließt Klappe nicht #561
+- leere Fruchtauswahl bei Ballensammlern führt zu Fehlern (Auswahl Ballen nicht notwendig) #596
+- Fahrzeugeinstellungen (z.Bsp. Abholne&Abliefern) sind nach einem Neustart verschwunden #609
+- Anbaugeräte klappen nicht zusammen, wenn CP unterbrochen wird #618
+- reduzierte Geschwindigkeit, wenn ein Förderband angehangen wird #673
+- Drescher fährt mit Treppe in Arbeitsposition #679
+- beim Ballensammeln mit CP und Abfahren mit AD kam es zu Performanceeinbußen (CP-AD-Pingpong) #750
+
+## Neues:
+- Benutzereinstellung Skalierung der Verbindungsliniendicke hinzugefügt
+- die Aufzeichnung pausiert nicht, wenn man das Fahrzeug verlässt:
+> experimenteller Schalter "Record While Not In Vehicle" ermöglicht das Verlassen des Fahrzeugs während der Aufzeichnung (mögliches Szenario ist z.B. das Feldrandaufzeichnen mit CP)  
+> wird nicht gespeichert, um unbeabsichtigte Aufnahmen zu verhindern
+- AD kann Züge steuern
+- Erweiterung der Nutzung von TrafficDetection mit LS22- oder LS19-Kollisionen (neue Kollisions-Bits)
+> gilt nur für die Fahrten auf Routen, nicht auf dem Feld  
+> https://gdn.giants-software.com/thread.php?categoryId=22&threadId=9694
+
+***
+
 # Release 2.0.0.7 (01.07.2022):
 
 ## Bugfixes und Verbesserungen:
