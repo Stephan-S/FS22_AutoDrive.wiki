@@ -1,3 +1,33 @@
+# Release 2.0.0.9 (04.12.2022):
+
+## Bugfixes and improvements:
+- fixed various problems with the PnH DLC
+- fixed counter for distributed loading (counts down after each loading) #532
+- delete last waypoint of section if it would then a dead point
+- if an AD driver is refueling or repairing, other AD drivers are immediately assigned to the harvester
+- problems with AD driver in connection with CP auger waggon solved
+- several problems auger waggon solved #575 #654 #686
+- in multiplayer the vehicle affiliation plays a role in the sale of goods #39
+- Kronge GX520 does not close flap #561
+- empty fruit selection for bale collectors leads to errors (no need to select bales) #596
+- vehicle settings (like pickup&deliver) disappeared after a restart #609
+- attachments do not fold when CP is interrupted #618
+- reduced speed if a conveyor belt is attached #673
+- combine driving with stairs in work position #679
+- when collecting balls with CP and driving off with AD, performance degradation occurred (CP-AD ping-pong) #750
+
+## New:
+- added user setting scale connection line thickness
+- recording pauses when you leave the vehicle:
+> experimental switch "Record While Not In Vehicle" allows leaving the vehicle during recording (possible scenario is e.g. field edge recording with CP)   
+> will not be saved to prevent unintentional recording
+- AD can handle trains
+- extended usage of TrafficDetection with FS22 or FS19 collision (new collisions bits)
+> only for routes, not on fields  
+> https://gdn.giants-software.com/thread.php?categoryId=22&threadId=9694
+  
+***
+  
 # Release 2.0.0.7 (01.07.2022):
 
 ## Bugfixes and improvements:
