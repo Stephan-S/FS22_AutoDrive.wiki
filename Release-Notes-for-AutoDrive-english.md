@@ -21,7 +21,10 @@
 - recording pauses when you leave the vehicle:
 > experimental switch "Record While Not In Vehicle" allows leaving the vehicle during recording (possible scenario is e.g. field edge recording with CP)   
 > will not be saved to prevent unintentional recording
-- AD can handle trains
+- AD can handle trains:
+> target points must be 1-1.5x lengths of a wagon behind the trigger (no route network necessary)  
+> for reaching the target point the last wagon of the train counts  
+> they drive only forward, speed at the trigger is always 10 km/h  
 - extended usage of TrafficDetection with FS22 or FS19 collision (new collisions bits)
 > only for routes, not on fields  
 > https://gdn.giants-software.com/thread.php?categoryId=22&threadId=9694
