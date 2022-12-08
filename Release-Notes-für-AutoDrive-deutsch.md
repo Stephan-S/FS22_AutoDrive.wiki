@@ -21,7 +21,10 @@
 - die Aufzeichnung pausiert nicht, wenn man das Fahrzeug verlässt:
 > experimenteller Schalter "Record While Not In Vehicle" ermöglicht das Verlassen des Fahrzeugs während der Aufzeichnung (mögliches Szenario ist z.B. das Feldrandaufzeichnen mit CP)  
 > wird nicht gespeichert, um unbeabsichtigte Aufnahmen zu verhindern
-- AD kann Züge steuern
+- AD kann Züge steuern:
+> Zielpunkte müssen 1-1,5x Längen eines Waggons hinter dem Trigger liegen (kein Streckennetz notwendig)  
+> für das Erreichen des Zielpunktes zählt der letzte Waggon des Zuges  
+> sie fahren nur vorwärts, Geschwindigkeit am Trigger ist immer 10 km/h  
 - Erweiterung der Nutzung von TrafficDetection mit LS22- oder LS19-Kollisionen (neue Kollisions-Bits)
 > gilt nur für die Fahrten auf Routen, nicht auf dem Feld  
 > https://gdn.giants-software.com/thread.php?categoryId=22&threadId=9694
