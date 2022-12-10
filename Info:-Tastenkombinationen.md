@@ -34,9 +34,9 @@ im Editor-Modus:
 * Wegpunkt löschen: <kbd>LALT</kbd> + <kbd>LMB</kbd> auf den Wegpunkt
 * Wegpunkt verschieben: mit <kbd>RMB</kbd> greifen, dann verschieben und <kbd>RMB</kbd> am neuen Ort loslassen
 * Wegpunkt verschieben und Höhe beibehalten: mit <kbd>RMB</kbd> greifen, <kbd>LShift</kbd> drücken und halten, dann erst den Wegpunkt verschieben
-* Wegpunkte zwischen 2 Kreuzungen ändern -> Priorität ändern: 1. <kbd>LMB</kbd> auf Kreuzungspunkt, 2. <kbd>LShift</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
-* Wegpunkte zwischen 2 Kreuzungen ändern -> Richtung ändern: 1. <kbd>LMB</kbd> auf Kreuzungspunkt, 2. <kbd>LSTRG</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
-* Wegpunkte zwischen 2 Kreuzungen löschen: 1. <kbd>LMB</kbd> auf den Kreuzungspunkt, 2. <kbd>LShift</kbd> + <kbd>LSTRG</kbd> + <kbd>LALT</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
+* Wegpunkte zwischen 2 Kreuzungen ändern / hinter einer Kreuzung -> Priorität ändern: 1. <kbd>LMB</kbd> auf Kreuzungspunkt, 2. <kbd>LShift</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
+* Wegpunkte zwischen 2 Kreuzungen ändern / hinter einer Kreuzung -> Richtung ändern: 1. <kbd>LMB</kbd> auf Kreuzungspunkt, 2. <kbd>LSTRG</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
+* Wegpunkte zwischen 2 Kreuzungen / hinter einer Kreuzung löschen : 1. <kbd>LMB</kbd> auf den Kreuzungspunkt, 2. <kbd>LShift</kbd> + <kbd>LSTRG</kbd> + <kbd>LALT</kbd> + <kbd>LMB</kbd> auf 1. Wegpunkt hinter der Kreuzung
 * Kurve zwischen 2 Wegpunkten: <kbd>LMB</kbd> auf Wegpunkt, mit dem Mauszeiger auf den anderen Wegpunkt zeigen, Mausrad drehen bis die gewünschte Kurve erreicht ist und dann <kbd>LMB</kbd> auf den Wegpunkt
 
 ### Abkürzungen
