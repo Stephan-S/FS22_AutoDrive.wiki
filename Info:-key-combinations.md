@@ -34,9 +34,9 @@ in edit mode
 * delete waypoint: <kbd>LALT</kbd> + <kbd>LMB</kbd> on waypoint
 * move waypoint: grab with <kbd>RMB</kbd> and move it
 * move waypoint on same altitude: grab with <kbd>RMB</kbd>, press and hold <kbd>LShift</kbd>, then move the waypoint
-* change waypoints between 2 intersections -> change priority: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LShift</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
-* change waypoints between 2 intersections -> change direction: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
-* delete waypoints between 2 intersections: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LShift</kbd> + <kbd>LCTRL</kbd> + <kbd>LALT</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
+* change waypoints between 2 intersections / behind 1 intersection -> change priority: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LShift</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
+* change waypoints between 2 intersections / behind 1 intersection -> change direction: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LCTRL</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
+* delete waypoints between 2 intersections / behind 1 intersection: 1. <kbd>LMB</kbd> on crossing waypoint, 2. <kbd>LShift</kbd> + <kbd>LCTRL</kbd> + <kbd>LALT</kbd> + <kbd>LMB</kbd> on 1st waypoint behind the crossing
 * Curve between 2 waypoints: <kbd>LMB</kbd> to waypoint, point mouse cursor to the other waypoint, turn mouse wheel until the desired curve is reached and then <kbd>LMB</kbd> to the waypoint
 
 ### Abbreviations
