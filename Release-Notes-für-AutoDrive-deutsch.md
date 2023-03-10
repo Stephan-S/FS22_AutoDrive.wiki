@@ -1,6 +1,6 @@
 # Release 2.0.0.9 (04.12.2022):
 
-## Bugfixes and improvements:
+## Bugfixes und Verbesserungen:
 - diverse Probleme mit dem PnH-DLC behoben
 - Zähler für verteiltes Beladen behoben (zählt nach jedem Beladevorgang runter) #532
 - letzten Wegpunkt eines Abschnitts löschen, wenn es eine Sackgasse ist
