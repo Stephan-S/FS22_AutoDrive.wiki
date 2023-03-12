@@ -1,3 +1,41 @@
+# Release 2.0.1.0 (12.03.2023):
+
+## Bugfixes und Verbesserungen:
+- der HUD-Status (offen/geschlossen) wird nicht gespeichert #765
+- experimentelles Feature "Fold implements" wurde nicht gespeichert #829 #837
+- Benutzereinstellungen wurden auf Servern nur teilweise gespeichert
+- nach Spielstart konnten Fahrzeuge Felder nicht direkt verlassen, wenn AutoDrive gestartet wird #793
+- es wurden nur die Filltypes vom Lager geprüft, aber nicht ob diese auch beim Ladetrigger verfügbar sind (z.Bsp. Diesel für eine Produktion, Fahrzeuge wollten dort aber tanken) #792
+- Anfahren vermeiden, wenn der Anhänger leer aber nicht vollständig zusammengeklappt ist
+- Planen werden vor dem Abfahren nun auch geschlossen
+- Problem mit Ladewagen behoben, welcher unter gewissen Umständen nicht abladen konnte #764
+- bei einem Trecker mit Feldspritze und Zusatztank wurden nicht beide befüllt #781
+- Verbesserung bzgl. Rückwärtsfahren beim Laden/Entladen:
+> AD fährt nicht mehr rückwärts weiter bis zum Erreichen des Zielpunktes, wenn vorher be-/entladen werden konnte sondern es wird mit der nächsten Aufgabe weitergemacht  
+> ist das Be-/Entladeziel die Parkposition, wird nicht versucht, diese erneut anzufahren  
+- Verbesserung bzgl. Wasser laden, wenn das Fahrzeug selber und ein Hänger/Trailer Wasser laden können
+- Verbesserung bzgl. der Erkennung von Bunkersilos
+- Front-Kollisionserkennung wird in Durchfahrsilos deaktiviert, da das Schüttgut auch eine Kolli hat #725
+- beim verteilten Abladen wird der Zähler mit jedem Ladevorgang reduziert
+- beim verteilten Abladen wird nur am ersten Trigger innerhalb Silo-Distanz entladen, auch wenn mehrere Trigger vorhanden sind  ("Gewächshausruckeln")
+- Verbesserung bzgl. des Abfahrers für Drescher und Roder auf unebenen Feldern (Hügel-/Hangfelder)
+- Optimierung bzgl. des Steckenbleibens eines Abfahrers an bestimmten Geländeneigungen
+- Rework der Kollisions-Berechnung bzgl. der neuen LS22-CollisionFlags #772
+- beim Aufzeichnen einer Nebenstrecke konnte nicht direkt eine Rückwärtslinie aufgezeichnet werden #790
+- Mods mit fehlerhaften ai-Einträgen führen zu Fehlern #828
+
+## Neues:
+- AD prüft sich selbst auf den korrekten Dateinamen "FS22_AutoDrive.zip":
+> hat die ZIP-Datei nicht den korrekten Namen, erscheint eine Warnmeldung
+- Ampelanlagen mit Kollision (AI_Blocking) werden erkannt #780
+- Erkennung von Holzablade-Triggern ergänzt (kann aber noch nicht zum Entladen genutzt werden)
+- Ballenwagen entladen am Zielpunkt:
+> die Vanilla-Ballenwagen laden nun am Zielpunkt ab, ein Trigger ist nicht mehr notwendig  
+> es wird am Zielpunkt angehalten, das Abladen gestartet, min. 20 Sekunden gewartet, 4m vorwärts gefahren, eingeklappt und erst dann weiter gefahren  
+> MP/Dedi: aufgrund von Synchro-Problemen seitens Giants kann es sein, dass Ballenlader nach Beendigung des Entladevorgangs die Ladefläche hochkant stehen bleibt (ohne Kolli)  
+
+***
+
 # Release 2.0.0.9 (04.12.2022):
 
 ## Bugfixes und Verbesserungen:
