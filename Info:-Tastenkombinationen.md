@@ -8,9 +8,9 @@ wenn in den persönlichen Einstellungen aktiviert:
 * unteres Ziel setzen: <kbd>RMB</kbd> auf einen AD-Zielpunkt
 
 ### Parken
-* zuweisen (im Editor-Modus): <kbd>LSTRG</kbd> + <kbd>RMB</kbd> auf P
-* löschen (im Editor-Modus): <kbd>LALT</kbd> + <kbd>RMB</kbd> auf P
-* zum P schicken: <kbd>LMB</kbd> auf P
+* Parkplatz zuweisen (im Editor-Modus): <kbd>LSTRG</kbd> + <kbd>RMB</kbd> auf P im HUD
+* Zuweisung löschen (im Editor-Modus): <kbd>LALT</kbd> + <kbd>RMB</kbd> auf P im HUD
+* zum Parkplatz schicken: <kbd>LMB</kbd> auf P
 
 ### Strecken aufzeichnen (während dem Fahren)
 im Editor-Modus:
