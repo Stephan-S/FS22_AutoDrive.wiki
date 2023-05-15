@@ -8,9 +8,9 @@ if activated in the personal settings:
 * set lower target point: <kbd>RMB</kbd> on an AD target point
 
 ### Parking
-* assign P (in edit mode): <kbd>LCTRL</kbd> + <kbd>RMB</kbd> on P
-* delete P (in edit mode): <kbd>LALT</kbd> + <kbd>RMB</kbd> on P
-* send to P: <kbd>LMB</kbd> on P
+* assign parking lot (in edit mode): <kbd>LCTRL</kbd> + <kbd>RMB</kbd> on P in the HUD
+* delete parking lot (in edit mode): <kbd>LALT</kbd> + <kbd>RMB</kbd> on P in the HUD
+* send to parking lot: <kbd>LMB</kbd> on P in the HUD
 
 ### Lines
 in edit mode (while driving)
