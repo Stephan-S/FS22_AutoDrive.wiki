@@ -1,3 +1,38 @@
+# Release 2.0.1.2 (21.07.2023):
+
+## Bugfixes und Verbesserungen:
+- falsche Statusmeldung nach Beenden einer Tour (verteiltes Abladen) #853
+- "Fold Implements"-Einstellung wird im MP nicht korrekt angezeigt #850
+- nach Entladen im Bunkersilo wird auf das Schließen der Hänger gewartet
+- HUD-Einstellungen werden im gehosteten MP nicht korrekt gespeichert #869
+- Rückwärtsfahren mit div. Geräten funktioniert nicht #255, 897
+- beim verteilten Be-/Entladen wird der Zähler bei einer Reparatur oder Betankung zurückgesetzt #693
+- Saatgut-/Düngertanks für die Beladung berücksichtigen
+- Erkennung von Gras/Grasschwad als Frucht (Fruchtumfahrung)
+- Verbesserungen in der Pfadfindung/-berechnung auf dem Feld
+
+## Neues:
+UniversalAutoLoad (UAL):
+- Frucht-/Güterauswahl ist in der AD-HUD Pulldown-Liste nicht verfügbar
+- Lade- und Entlade-Füllstand in % sind nicht wirklich ermittelbar, da unterschiedliche Größen von Ladeobjekten zu einer unvorhersehbaren Anzahl von Objekten führen, welche geladen werden können (95/99/100% um vollständig zu laden, 0/10% um etwas zu laden)
+- ein voller Anhänger wird von UAL nur erkannt, wenn kein weiteres Objekt im Ladebereich auf den Anhänger geladen werden kann
+- im Lade-/Entladebereich werden beide Vorhänge geöffnet/geschlossen sein (z.Bsp. beim Krone Profi Liner)
+- funktioniert nicht mit Zügen (manuelles Be-/Entladen erforderlich)
+- erfordert mindestens UAL 1.3.1.16
+
+Multiselect von Früchten/Gütern:
+- Mehrfachauswahl = STRG gedrückt halten + Linksklick auf gewünschte Listeneinträge
+- Eintrag aus Mehrfachauswahl löschen = STRG gedrückt halten + Linksklick auf zu löschenden Listeneintrag
+- Deselektion = Linksklick auf irgendeinen nicht selektierten/markierten Listeneintrag
+- alles auswählen = ALT gedrückt halten + Linksklick auf irgendeinen Listeneintrag
+- alles löschen = ALT gedrückt halten + Linksklick auf irgendeinen Listeneintrag
+- das Symbol vor der Listenauswahl zeigt den Status an, wobei man es per Linksklick ändern kann (nur bei aktivem Multiselect):
+> einzelne Frucht (weiß): es ist nur eine Frucht ausgewählt  
+> eine kleine und eine große Frucht (blau): es sind mehrere Früchte ausgewählt und es wird immer die Frucht zuerst gewählt, welche am meisten z.Bsp. in einem Silo vorhanden ist  
+> 3 große Früchte (blau): es sind mehrere Früchte ausgewählt und die Früchte werden bei jedem Beladevorgang durchrotiert  
+
+***
+
 # Release 2.0.1.0 (12.03.2023):
 
 ## Bugfixes und Verbesserungen:
