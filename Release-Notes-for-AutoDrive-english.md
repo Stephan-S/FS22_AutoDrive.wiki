@@ -1,3 +1,38 @@
+# Release 2.0.1.2 (21.07.2023):
+
+## Bugfixes and improvements:
+- wrong status message after finishing a tour (distributed unloading) #853
+- "Fold Implements" setting is not displayed correctly in MP #850
+- after unloading in the bunker silo, AD waits for the hangers to close
+- HUD settings are not saved correctly in hosted MP #869
+- Reverse driving with several devices does not work #255, 897
+- during distributed loading/unloading the counter is reset in case of repair or refueling #693
+- consider seed/fertilizer tanks for loading
+- recognition of grass/grass swath as fruit (fruit bypass)
+- improvements in path finding/calculation on the field
+
+## New:
+UniversalAutoLoad (UAL):
+- Fruit/goods selection is not available in the AD-HUD pull-down list
+- charge and discharge fill level in % are not really determinable, because different sizes of charge objects lead to an unpredictable number of objects which can be charged (95/99/100% to charge completely, 0/10% to charge a little bit)
+- a full trailer is detected by UAL only if no other object in the loading area can be loaded onto the trailer
+- in the loading/unloading area both curtains will be open/closed (e.g. Krone Profi Liner)
+- does not work with trains (manual loading/unloading required)
+- requires at least UAL 1.3.1.16
+
+Multiselect of fruits/goods:
+- multiple selection = hold CTRL + left click on desired list entries
+- delete entry from multiple selection = hold CTRL + left click on list entry to be deleted
+- deselection = left click on any unselected/not marked list entry
+- select all = hold ALT + left click on any list entry
+- deselect all = hold ALT + left click on any list entry
+- the icon in front of the list selection shows the status and you can change it by left-clicking (only when multiselect is active):
+> single fruit (white): only one fruit is selected  
+> one small and one large fruit (blue): several fruits are selected and the fruit that is most present, e.g. in a silo, is always selected first  
+> 3 large fruits (blue): several fruits are selected and the fruits are rotated during each loading process  
+
+***
+
 # Release 2.0.1.0 (12.03.2023):
 
 ## Bugfixes and improvements:
