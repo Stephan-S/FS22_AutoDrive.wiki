@@ -1,3 +1,11 @@
+# Release 2.0.1.4 (29.08.2023):
+
+## Bugfixes und Verbesserungen:
+- Rückwärtsfahren mit Unterbodengewicht EZ 1700 und angehangenem Equipment mit Achsen nicht möglich #948
+- Fahrzeuge fahren nach dem Abladen nicht mehr weiter (Abholen&Abliefern, Drescher-Modus) #938, 942, 946
+
+***
+
 # Release 2.0.1.2 (21.07.2023):
 
 ## Bugfixes und Verbesserungen:
