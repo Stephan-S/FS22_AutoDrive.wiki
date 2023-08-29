@@ -1,3 +1,11 @@
+# Release 2.0.1.4 (29.08.2023):
+
+## Bugfixes and improvements:
+- reverse driving with underbody weight EZ 1700 and attached equipment with axles not possible #948
+- vehicles do not continue after unloading (pickup&delivery, combine mode) #938, 942, 946
+
+***
+
 # Release 2.0.1.2 (21.07.2023):
 
 ## Bugfixes and improvements:
