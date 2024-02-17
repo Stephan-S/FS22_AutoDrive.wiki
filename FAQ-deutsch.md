@@ -8,14 +8,14 @@
 
 Diese verschwinden automatisch, wenn man das Streckennetz-Debugging deaktiviert.
 
-**AutoDrive startet nicht / wird nicht in der Modliste angezeigt**
-Löche alle ZIP Dateien mit dem Namen "AutoDrive" aus deinem mods-Ordner raus.
-Lade anschließend die Datei von hier neu runter: https://github.com/Stephan-S/FS22_AutoDrive/releases/latest/download/FS22_AutoDrive.zip
+**AutoDrive startet nicht / wird nicht in der Modliste angezeigt**  
+Löche alle ZIP Dateien mit dem Namen "AutoDrive" aus deinem mods-Ordner raus.  
+Lade anschließend die Datei von hier neu runter: https://github.com/Stephan-S/FS22_AutoDrive/releases/latest/download/FS22_AutoDrive.zip  
 
-**Die Wegpunkte werden nicht mehr angezeigt aber die Linien schon**
-Drücke die rechte STRG-Taste einmal.
+**Die Wegpunkte werden nicht mehr angezeigt aber die Linien schon**  
+Drücke die rechte STRG-Taste einmal.  
 
-**Es werden weder Wegpunkte noch Linien angezeigt.**
-Schließe das Spiel und navigiere in den Ordner "Dokumente\My Games\FarmingSimulator2022\shader_cache". Lösche dort alle enthaltenen Dateien raus.
-Wenn du nun ein savegame lädst, sollte das AD-Netz wieder sichtbar sein.
-Hinweis: der Cache wird neu aufgebaut und während dieser Zeit kann es im Spiel zu Rucklern kommen.
+**Es werden weder Wegpunkte noch Linien angezeigt.**  
+Schließe das Spiel und navigiere in den Ordner "Dokumente\My Games\FarmingSimulator2022\shader_cache". Lösche dort alle enthaltenen Dateien raus.  
+Wenn du nun ein savegame lädst, sollte das AD-Netz wieder sichtbar sein.  
+Hinweis: der Cache wird neu aufgebaut und während dieser Zeit kann es im Spiel zu Rucklern kommen.  
