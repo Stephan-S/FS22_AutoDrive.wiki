@@ -8,13 +8,13 @@
 These disappear automatically when you disable route network debugging.
 
 **AutoDrive does not start / is not displayed in the modlist**  
-Delete all ZIP files with the name "AutoDrive" from your mods folder.
-Then download the file again from here: https://github.com/Stephan-S/FS22_AutoDrive/releases/latest/download/FS22_AutoDrive.zip
+Delete all ZIP files with the name "AutoDrive" from your mods folder.  
+Then download the file again from here: https://github.com/Stephan-S/FS22_AutoDrive/releases/latest/download/FS22_AutoDrive.zip  
 
 **The waypoints are no longer displayed but the lines are**  
-Press the right CTRL key.
+Press the right CTRL key.  
 
 **Neither waypoints nor lines are displayed.**  
-Close the game and navigate to the folder "Documents\My Games\FarmingSimulator2022\shader_cache". Delete all files contained there.
-If you now load a savegame, the AD network should be visible again.
-Note: the cache will be rebuilt and the game may stutter during this time.
+Close the game and navigate to the folder "Documents\My Games\FarmingSimulator2022\shader_cache". Delete all files contained there.  
+If you now load a savegame, the AD network should be visible again.  
+Note: the cache will be rebuilt and the game may stutter during this time.  
