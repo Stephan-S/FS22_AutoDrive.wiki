@@ -24,7 +24,9 @@ in edit mode (while driving)
 in edit mode
 * show/hide waypoints: press <kbd>RCTRL</kbd>
 * create one waypoint: <kbd>LCTRL</kbd> + <kbd>LMB</kbd>
-* connect automatically during creation: hold <kbd>LCTRL</kbd> + <kbd>LMB</kbd>
+* create oneway line: hold down <kbd>LCTRL</kbd> and press then <kbd>LMB</kbd> to create the waypoints
+* create twoway line: hold down <kbd>LCTRL</kbd> + <kbd>LALT</kbd> and press then <kbd>LMB</kbd> to create the waypoints
+* create oneway secondary< route line: hold down <kbd>LCTRL</kbd> + <kbd>LShift</kbd> and press then <kbd>LMB</kbd> to create the waypoints
 * connect green line: <kbd>LMB</kbd> on 1st waypoint, <kbd>LMB</kbd> on 2nd waypoint
 * connect blue line: <kbd>LMB</kbd> on 2nd waypoint, <kbd>LMB</kbd> on 1st waypoint
 * connect orange line: <kbd>LMB</kbd> on 1st waypoint, <kbd>LShift</kbd> + <kbd>LMB</kbd> on 2nd waypoint
