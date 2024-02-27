@@ -24,7 +24,9 @@ im Editor-Modus:
 im Editor-Modus:
 * Wegpunkte ein-/ausblenden: <kbd>RSTRG</kbd> drücken
 * einzelnen Wegpunkt erstellen: <kbd>LSTRG</kbd> + <kbd>LMB</kbd>
-* automatisch bei Erstellung verbinden: <kbd>LSTRG</kbd> halten + <kbd>LMB</kbd>
+* Einbahnstraße automatisch bei Erstellung verbinden: <kbd>LSTRG</kbd> gedrückt halten und dann mit <kbd>LMB</kbd> die Wegpunkte erstellen
+* Zwei-Wege-Linie automatisch bei Erstellung verbinden: <kbd>LSTRG</kbd> + <kbd>LALT</kbd> gedrückt halten und dann mit <kbd>LMB</kbd> die Wegpunkte erstellen
+* Nebenstrecke automatisch bei Erstellung verbinden: <kbd>LSTRG</kbd> + <kbd>LShift</kbd> gedrückt halten und dann mit <kbd>LMB</kbd> die Wegpunkte erstellen
 * verbinden: grüne Linie: <kbd>LMB</kbd> auf 1. Punkt, <kbd>LMB</kbd> auf 2. Punkt
 * verbinden: blaue Linie: <kbd>LMB</kbd> auf 2. Punkt, <kbd>LMB</kbd> auf 1. Punkt
 * verbinden: hellblaue Linie (rückwärts): <kbd>LMB</kbd> auf 1. Punkt, <kbd>RShift</kbd> + <kbd>LMB</kbd> auf 2. Punkt
