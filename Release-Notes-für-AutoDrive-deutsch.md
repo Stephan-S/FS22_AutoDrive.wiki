@@ -1,3 +1,42 @@
+# Release 2.0.1.6 (27.02.2024):
+
+## Bugfixes und Verbesserungen:
+- Warnung beim Konsolenbefehl "restartMySavegame" behoben #986
+- Kurven per Mausrad auch bei dualen Strecken ermöglicht (blaue/braune Linien) #94
+- Anpassung Kollisionssensor zur Verhinderung unnötiger Bremsmanöver z.Bsp. an steilen Straßen #211, 587
+- max. Siloabstand kann global und nun auch Fahrzeugspezifisch eingestellt werden #204, 735, 858, 962
+- Experimentelles Feature "Fold Implements" steht per Default auf "Yes", wurde aber bisher ignoriert #829, 837
+- Anzahl Wiederholungen von max. 9 auf 99 erweitert #860, 862
+- Anzahl Wiederholungen lassen sich per Mausrad einstellen (per LShift noch schneller) #993, 996, 1000
+- Einträge im F1-Menü wurden trotz Deaktivierung noch angezeigt #980, 1042
+- nach Wechsel von einem Ladegut auf Multiselect war das vorher einzeln gewählte noch mit aktiv #990
+- Hintergrundfarbe für Textfeld einstellbar sowie Anzeigeskalierung für Linien auf 1000% erhöht #991
+- AD hält unter einer Brücke, wenn ein Zug drüber fährt #995
+- Verteiltes Abladen bei Feldausfahrtstrategue "Nächstgelegen" funktioniert nicht #998, 1015
+- Fehler in 'currentDischargeNode' (a nil value) #1061
+- Änderung Winkel (hinter Wegpunkt), welchen AD noch fährt/zum Abbiegen nutzt, von 90 auf 80° reduziert
+- Verbesserung in der Erkennung von Fahrzeugen auf 2-Wege-Strecken (Fahrzeuge in gleicher Richtung wurden nicht korrekt erkannt)
+- Vollernter aus der Premium-Expansion wurde auf der falschen Seite angefahren #1034
+
+## Neue Features:
+Bunkersilo-Fahrzeugmanager zwecks Erkennung von Fahrzeugen in Silo:
+- gilt nur für Fahrzeuge, welche im gleichen Silo abladen (verteiltes Abladen, Ziele in einem Ordner)
+- die Erkennungsentfernung kann in den globalen Einstellungen angepasst werden
+- hat keinen Einfluss auf CoursePlay-Siloverdichter
+
+Erweiterung Wegpunkterstellung per Mausklick:
+- schon vorhanden: mit LSTRG + LALT und dann LMB wird eine 2-Wege-Strecke erstellt
+- neu: mit LShift + LSTRG und dann LMB kann man Nebenstrecken erstellen
+
+Debugging von Wegpunkten außerhalb der Map (im Singleplayer!):
+- ein Fahrzeug in die Nähe der Wegpunkte bringen
+- Editor-Modus aktivieren und anschließend das Streckennetz-Debugging
+- wenn dann das Entwickler-Debugging aktiviert wird, werden die Wegpunkte zum Fahrzeug hin verschoben
+> Hinweis: funktioniert nur für Wegpunkte, welche außerhalb der Map liegen.  
+> Bsp. Standardmapgröße 1.024 x 1.024: die Koordinaten der Wegpunkte müssen größer 1.024 oder kleiner -1.024 sein.  
+
+***
+
 # Release 2.0.1.4 (29.08.2023):
 
 ## Bugfixes und Verbesserungen:
