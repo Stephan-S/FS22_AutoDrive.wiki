@@ -19,6 +19,7 @@ in edit mode (while driving)
 * record blue line: <kbd>RMB</kbd> on REC
 * record orange line: <kbd>LShift</kbd> + <kbd>LMB</kbd> on REC
 * record brown line: <kbd>LShift</kbd> + <kbd>RMB</kbd> on REC
+* NOTE: as soon as you reverse during recording, a reverse line (light blue) will be recorded!
 
 ### Waypoints
 in edit mode
