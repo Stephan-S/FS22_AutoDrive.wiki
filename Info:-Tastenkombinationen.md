@@ -19,6 +19,7 @@ im Editor-Modus:
 * hellblaue Linie (rückwärts): <kbd>LMB</kbd> auf REC und dann einfach rückwärts fahren
 * orangene Linie aufzeichnen: <kbd>LShift</kbd> + <kbd>LMB</kbd> auf REC
 * braune Linie aufzeichnen: <kbd>LShift</kbd> + <kbd>RMB</kbd> auf REC
+* HINWEIS: sobald man während der Aufzeichnung rückwärts fährt, wird auch eine Rückwärtslinie (hellblau) aufgezeichnet!
 
 ### Wegpunkte
 im Editor-Modus:
