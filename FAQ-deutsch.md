@@ -8,6 +8,13 @@
 
 Diese verschwinden automatisch, wenn man das Streckennetz-Debugging deaktiviert.
 
+**Welche Linienfarbe bedeutet was?**
+-  grün = in eine Richtung befahrbar (Hauptstrasse)
+-  gelb = in eine Richtung befahrbar (Nebenstrecke)
+-  dunkelblau = in beide Richtungen befahrbar (Hauptstrasse)
+-  braun = in beide Richtungen befahrbar (Nebenstrasse)
+-  hellblau = wird rückwärts befahren
+ 
 **AutoDrive startet nicht / wird nicht in der Modliste angezeigt**  
 Löche alle ZIP Dateien mit dem Namen "AutoDrive" aus deinem mods-Ordner raus.  
 Lade anschließend die Datei von hier neu runter: https://github.com/Stephan-S/FS22_AutoDrive/releases/latest/download/FS22_AutoDrive.zip  
