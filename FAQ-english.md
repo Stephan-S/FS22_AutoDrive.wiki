@@ -7,6 +7,13 @@
 
 These disappear automatically when you disable route network debugging.
 
+**Which line color means what?
+- green = one-way route (main road)
+- yellow = one-way route (secondary road)
+- dark blue = passable in both directions (main road)
+- brown = passable in both directions (secondary road)
+- light blue = can be reversed 
+ 
 **AutoDrive does not start / is not displayed in the modlist**  
 Delete all ZIP files with the name "AutoDrive" from your mods folder.  
 Then download the file again from here: https://github.com/Stephan-S/FS22_AutoDrive/releases/latest/download/FS22_AutoDrive.zip  
