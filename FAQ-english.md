@@ -7,7 +7,7 @@
 
 These disappear automatically when you disable route network debugging.
 
-**Which line color means what?
+**Which line color means what?**
 - green = one-way route (main road)
 - yellow = one-way route (secondary road)
 - dark blue = passable in both directions (main road)
