@@ -1,3 +1,21 @@
+# Release 2.0.1.8 (19.11.2024):
+
+## Bugfixes and improvements:
+- reverse lines were sometimes not displayed correctly on the helper map
+- unintentional target point change is avoided when a target point is deleted
+- left CTRL key and mouse wheel can be used to scroll faster through the target list
+- the scaling of destination point names in editor mode can be changed
+- vehicles over/under bridges are no longer considered as collisions
+- resetting the loop count for pickup and deliver mode will be done...
+> when AD is started/stopped  
+> when the order is completed  
+> no longer when AD is refueling or repairing independently  
+- empty AD bunker silo fillers always drive away and are no longer stopped
+- harvesters are only approached if the unloading area is free and accessible
+- several improvements in pathfinding on the field (unloader, field exit, crop bypass, etc.)
+
+***
+
 # Release 2.0.1.6 (27.02.2024):
 
 ## Bugfixes and improvements:
