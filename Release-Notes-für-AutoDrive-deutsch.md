@@ -1,3 +1,21 @@
+# Release 2.0.1.8 (19.11.2024):
+
+## Bugfixes und Verbesserungen:
+- Rückwärtslinien wurden teilweise nicht korrekt auf der Helferkarte angezeigt
+- unbeabsichtigter Zielpunktwechsel wird vermieden, wenn ein Zielpunkt gelöscht wird
+- mit linker STRG-Taste und Mausrad kann schneller durch die Zielpunktliste gescrollt werden
+- die Skalierung von Zielpunktnamen im Editor-Modus kann verändert werden
+- Fahrzeuge über/unter Brücken werden nicht mehr als Kolli berücksichtigt
+- Zurücksetzen der Schleifenzählung bei Abholen und Abliefern erfolgt...
+> wenn AD gestartet/gestoppt wird  
+> wenn der Auftrag abgeschlossen ist  
+> nicht mehr, wenn AD selbständig Tanken oder Reparieren fährt  
+- leere AD-Bunkersilo-Befüller fahren immer davon und werden nicht mehr aufgehalten
+- Ernter werden nur noch angefahren, wennn der Entladebereich frei und befahrbar ist
+- etliche Verbesserungen in der Pfadfindung auf dem Feld (Abfahrer, Feldausfahrt, Fruchtumfahrung, etc.)
+
+***
+
 # Release 2.0.1.6 (27.02.2024):
 
 ## Bugfixes und Verbesserungen:
