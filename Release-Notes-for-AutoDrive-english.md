@@ -47,9 +47,11 @@ Extension waypoint creation by mouse click:
 - new: with LCTRL + LShift and then LMB you can create branch lines
 
 Debugging of waypoints outside the map (in single player!):
-- bring a vehicle close to the waypoints
+Correction 23.12.2025:
+- bring a vehicle some meters away from waypoints
 - activate editor mode and then activate route network debugging
-- if developer debugging is then activated, the waypoints are moved towards the vehicle
+- if developer action (assign key for this!) is then activated, the waypoints are moved towards the vehicle
+  Important: developer action is NOT the menu setting debug developer!
 > Note: only works for waypoints that are outside the map.  
 > E.g. standard map size 1,024 x 1,024: the coordinates of the waypoints must be greater than 1,024 or less than -1,024.  
 
