@@ -47,9 +47,11 @@ Erweiterung Wegpunkterstellung per Mausklick:
 - neu: mit LShift + LSTRG und dann LMB kann man Nebenstrecken erstellen
 
 Debugging von Wegpunkten außerhalb der Map (im Singleplayer!):
-- ein Fahrzeug in die Nähe der Wegpunkte bringen
+Korrektur 23.12.2025:
+- ein Fahrzeug einige Meter von Wegpunkten entfernt bringen
 - Editor-Modus aktivieren und anschließend das Streckennetz-Debugging
-- wenn dann das Entwickler-Debugging aktiviert wird, werden die Wegpunkte zum Fahrzeug hin verschoben
+- wenn dann die Entwickler-Aktion (Tastenkombination zuweisen!) aktiviert wird, werden die Wegpunkte zum Fahrzeug hin verschoben
+  Nicht verwechseln mit Einstellung Debug Entwickler!
 > Hinweis: funktioniert nur für Wegpunkte, welche außerhalb der Map liegen.  
 > Bsp. Standardmapgröße 1.024 x 1.024: die Koordinaten der Wegpunkte müssen größer 1.024 oder kleiner -1.024 sein.  
 
